@@ -83,6 +83,7 @@ Inspired by the [awesome-public-datasets](https://github.com/awesomedata/awesome
 - [IHDS (India Human Development Survey)](https://ihds.umd.edu/) - Panel survey covering income, employment, education, health, gender, and social capital.
 - [World Bank — India Poverty & Equity Brief](https://www.worldbank.org/en/topic/poverty/brief/global-poverty-and-inequality-data) - Poverty headcount ratios, Gini coefficients, and multidimensional poverty indicators.
 - [World Inequality Database (WID)](https://wid.world/country/india/) - Pre-tax and post-tax income and wealth distribution data for India.
+- [Digital Scholar — Freelance Digital Marketing Price Examples](https://digitalscholar.in/blog/freelance-digital-marketing-rates-in-india/) - Sample of 116 publicly posted INR prices for digital marketing services, grouped by service and billing unit, with documented sampling.
 
 ## Global Aggregators & Multi-Sector
 
